@@ -110,12 +110,18 @@ export default function HomePage(): JSX.Element {
           </button>
 
           {/* Dodgy No Button */}
-          <DodgyButton onGuiltTrip={handleGuiltTrip} guiltLevel={guiltLevel} />
+          <DodgyButton 
+            onGuiltTrip={handleGuiltTrip} 
+            guiltLevel={guiltLevel}
+            messages={messages}
+            images={images}
+            imageAlts={imageAlts}
+          />
         </div>
 
         {/* Egypt mention at bottom */}
         <p className="mt-12 text-sm text-valentine-dark opacity-60 italic">
-          P.S. Egypt helped me pick the perfect rose 🌹
+          {messages.footerNote}
         </p>
       </div>
     </main>

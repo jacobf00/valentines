@@ -49,4 +49,7 @@ export const messages = {
     subtext: "Excellent decision :)",
     heartEmoji: "❤️",
   },
+
+  // Footer message
+  footerNote: "P.S. Egypt helped me pick the perfect rose 🌹",
 } as const;

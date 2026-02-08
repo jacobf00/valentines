@@ -2,15 +2,36 @@
 
 import { useState, useRef, useCallback } from 'react';
 
-import { messages } from '@/lib/messages';
-import { images, imageAlts } from '@/lib/images';
+interface GuiltTripMessage {
+  message: string;
+  subtext: string;
+}
+
+interface Messages {
+  buttons: {
+    yes: string;
+    no: string;
+  };
+  guiltTrip: readonly GuiltTripMessage[];
+}
+
+interface Images {
+  guiltTrip: readonly string[];
+}
+
+interface ImageAlts {
+  guiltTrip: readonly string[];
+}
 
 interface DodgyButtonProps {
   onGuiltTrip: (level: number) => void;
   guiltLevel: number;
+  messages: Messages;
+  images: Images;
+  imageAlts: ImageAlts;
 }
 
-export function DodgyButton({ onGuiltTrip, guiltLevel }: DodgyButtonProps): JSX.Element {
+export function DodgyButton({ onGuiltTrip, guiltLevel, messages, images, imageAlts }: DodgyButtonProps): JSX.Element {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
@@ -42,7 +63,7 @@ export function DodgyButton({ onGuiltTrip, guiltLevel }: DodgyButtonProps): JSX.
     setTimeout(() => {
       setShowGuiltMessage(false);
     }, 3000);
-  }, [guiltLevel, onGuiltTrip]);
+  }, [guiltLevel, onGuiltTrip, messages]);
 
   const currentGuiltMessage = messages.guiltTrip[Math.min(guiltLevel, messages.guiltTrip.length - 1)];
   const currentImage = images.guiltTrip[Math.min(guiltLevel, images.guiltTrip.length - 1)];

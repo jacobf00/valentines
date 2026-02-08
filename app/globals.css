@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border p-0 m-0;
+  }
+
+  html,
+  body {
+    @apply max-w-full overflow-x-hidden font-sans min-h-screen;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffccd5 100%);
+  }
+
+  h1, h2, h3 {
+    @apply font-script text-valentine-dark;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button {
+    @apply font-sans cursor-pointer border-0 outline-none;
+  }
+}

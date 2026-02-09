@@ -1,6 +1,6 @@
 // MESSAGES FOR JOHN - Easy to customize!
 // All text content is centralized here for easy editing
-// This version features Riker the English Cream Retriever instead of Egypt the cat
+// This version features Ryker the English Cream Retriever instead of Egypt the cat
 
 export const messages = {
   // Main question
@@ -15,22 +15,22 @@ export const messages = {
 
   // Guilt trip messages - shown when user tries to click "No"
   // Each message gets progressively more dramatic
-  // Mention Riker in creative ways!
+  // Mention Ryker in creative ways!
   guiltTrip: [
     {
-      message: "Riker is watching... and he's already judging you.",
+      message: "Ryker is watching... and he's already judging you.",
       subtext: "Are you really going to break his little heart?",
     },
     {
-      message: "Even Riker knows this is a bad decision.",
+      message: "Even Ryker knows this is a bad decision.",
       subtext: "Look at those puppy eyes... he's disappointed in you.",
     },
     {
-      message: "Riker just woofed: 'Say yes, human. Say yes.'",
+      message: "Ryker just woofed: 'Say yes, human. Say yes.'",
       subtext: "The retriever has spoken. Resistance is futile.",
     },
     {
-      message: "Riker is planning zoomies revenge as we speak...",
+      message: "Ryker is planning zoomies revenge as we speak...",
       subtext: "3am sock thievery will be the least of your worries.",
     },
   ],
@@ -52,5 +52,5 @@ export const messages = {
   },
 
   // Footer message
-  footerNote: "P.S. Riker helped me pick the perfect stick 🦴",
+  footerNote: "P.S. Ryker helped me pick the perfect stick 🦴",
 } as const;

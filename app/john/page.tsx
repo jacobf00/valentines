@@ -119,7 +119,7 @@ export default function JohnPage(): JSX.Element {
           />
         </div>
 
-        {/* Riker mention at bottom */}
+        {/* Ryker mention at bottom */}
         <p className="mt-12 text-sm text-valentine-dark opacity-60 italic">
           {messages.footerNote}
         </p>

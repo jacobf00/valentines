@@ -1,6 +1,6 @@
 // STOCK IMAGES FOR JOHN - Easy to replace with your own!
 // Just replace the URLs below with your own image links
-// This version features Riker the English Cream Retriever
+// This version features Ryker the English Cream Retriever
 
 export const images = {
   // Main dog image - shown on the first screen
@@ -9,7 +9,7 @@ export const images = {
   
   // Guilt trip images - shown when user tries to click "No"
   // These should be progressively sadder/pleading dogs
-  // REPLACE: Add your own images of Riker or other cute retrievers
+  // REPLACE: Add your own images of Ryker or other cute retrievers
   guiltTrip: [
     'https://images.unsplash.com/photo-1558788353-f76d92427f16?w=400&h=400&fit=crop',
     'https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=400&h=400&fit=crop',
@@ -28,7 +28,7 @@ export const images = {
 export const imageAlts = {
   mainCat: 'A cute English Cream Retriever',
   guiltTrip: [
-    'Riker looking disappointed',
+    'Ryker looking disappointed',
     'A sad pleading retriever',
     'The saddest puppy dog eyes begging you to say yes',
   ],
